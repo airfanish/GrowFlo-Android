@@ -1,0 +1,26 @@
+# Gradle and build artifacts
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio configuration
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Native build artifacts
+.externalNativeBuild/
+.cxx/
+
+# Signing keys
+*.jks
+*.keystore
+
+# Captured files
+captures/
+
+# Operating system files
+.DS_Store
+Thumbs.db
